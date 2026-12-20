@@ -92,6 +92,12 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+<!-- PostHog -->
+<script type="module">
+import posthog from 'https://cdn.jsdelivr.net/npm/posthog-js@1.438.12/+esm';
+posthog.init('phc_ogkrPhhhkwfhBuWN6MFzUP6FVveSeoSm5SPBgKUwxTqF', { api_host: 'https://eu.i.posthog.com', person_profiles: 'identified_only' });
+</script>
+<!-- End PostHog -->
 
 	</head>
 	<body>
